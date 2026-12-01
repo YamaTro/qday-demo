@@ -1,0 +1,16 @@
+# secrets — never commit
+.env
+.env.*
+!.env.example
+wallet/
+
+# dependencies / build output
+node_modules/
+artifacts/
+cache/
+coverage/
+ignition/deployments/
+
+# local evidence scratch (curated evidence/ JSONs are committed manually)
+*.log
+.DS_Store
